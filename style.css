@@ -596,3 +596,12 @@ main .btn-send:hover {
 		display: none;
 	}
 }
+#nombreInput{
+	margin-left: 30vw;
+}
+#botonbuscar{
+	margin-left: 30vw;
+}
+h1{
+	margin-left: 30vw;
+}

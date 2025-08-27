@@ -3,13 +3,14 @@ function buscarPersonaje() {
     const nombreUsar = document.getElementById("nombreInput").value.trim();
     console.log(nombreUsar);
     const xhr = new XMLHttpRequest();
-    const url = `https://imdb.iamidiotareyoutoo.com/search?${nombreUsar}`;
+    const url = `https://imdb.iamidiotareyoutoo.com/search?q=${nombreUsar}`;
     console.log(url);
     xhr.open("GET", url, true);
     xhr.onreadystatechange = function () {
         if (xhr.readyState === 4 && xhr.status === 200) {
             try {
                 const daticos = JSON.parse(xhr.responseText);
+                console.log(daticos);
                 if (daticos.results && daticos.results.length > 0) {
                     for (let i = 0; i < daticos.results.length; i++) {
                         let division = document.getElementById("resultados");
@@ -32,4 +33,3 @@ function buscarPersonaje() {
     };
     xhr.send();
 };
-console.log(buscarPersonaje);
