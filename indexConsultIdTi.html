@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+	<link rel="stylesheet" href="style.css">
+	<script src="main.js" async></script>
+	<title>pelis por Actor</title>
+</head>
+<body>
+	<section id="sidebar">
+		<a href="#" class="brand"><i class='bx bxs-smile icon'></i> AdminSite</a>
+		<ul class="side-menu">
+			<li><a href="#" class="active"><i class='bx bxs-dashboard icon' ></i> Dashboard</a></li>
+			<li class="divider" data-text="main">Main</li>
+			<li><a href="./indexPeli.html"><i class='bx bxs-chart icon' ></i> Peliculas y mas</a></li>
+			<li>
+				<a href="#"><i class='bx bxs-inbox icon' ></i> Filtrar por <i class='bx bx-chevron-right icon-right' ></i></a>
+				<ul class="side-dropdown">
+					<li><a href="./indexfilAñ.html">Año de lanzamiento</a></li>
+					<li><a href="./indexfilAc.html">Actor</a></li>
+					<li><a href="./indexfilRan.html">Rango</a></li>
+				</ul>
+			</li>
+			<li>
+				<a href="#"><i class='bx bxs-notepad icon' ></i> Consulta por <i class='bx bx-chevron-right icon-right' ></i></a>
+				<ul class="side-dropdown">
+					<li><a href="./indexConsultIdTi.html"></a>Identificadores y títulos</li>
+					<li><a href="./indexConsultURL.html"></a>URL</li>
+					<li><a href="./indexConsultAñosLan.html"></a>Años de lanzamiento</li>
+				</ul>
+			</li>
+		</ul>
+	</section>
+    <h1>buscar por actores</h1>
+    <h5>(*******)</h5>
+    <input type="text" id="nombreInput" />
+    <button onclick="buscarPersonaje()">Buscar</button>
+    <div id="resultados" class="resultado">
+    
+    </div>
+
+</body>
+<script src="./consultIdTi.js"></script>
+
+</html>

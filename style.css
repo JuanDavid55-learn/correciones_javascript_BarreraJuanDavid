@@ -602,6 +602,46 @@ main .btn-send:hover {
 #botonbuscar{
 	margin-left: 30vw;
 }
+.resultado{
+	margin-left: 18rem;
+	margin-bottom: 4rem;
+}
 h1{
 	margin-left: 30vw;
+}
+h5{
+	margin-left: 30vw;
+}
+input[placeholder="Ingresa un nombre..."]{
+    padding: 10px;
+    width: 250px;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+
+button{
+    font-size: 16px;
+    
+}
+button:hover{
+    background-color: aqua;
+}
+.resultado{
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card{
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 300px;
+}
+.card img{
+    width: 100%;
+    border-radius: 5px;
 }
